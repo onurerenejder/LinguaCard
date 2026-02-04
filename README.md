@@ -91,7 +91,7 @@ ingilizce_app/
 ### 1. Projeyi Klonlayın
 
 ```bash
-git clone https://github.com/kullanici-adi/ingilizce_app.git
+git clone https://github.com/onurerenejder/ingilizce_app.git
 cd ingilizce_app
 ```
 
